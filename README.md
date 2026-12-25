@@ -184,6 +184,7 @@ See the **Awesome Jekyll Plugins List** (github: [planetjekyll/awesome-jekyll-pl
 
 - [**Google Scholar for GitHub Pages**](https://github.com/cmccomb/google-scholar-for-github-pages) -- Render an exported Google Scholar CSV as a filterable publication list with one Liquid include; works on GitHub Pages without a plugin.
 - [**FormCargo Jekyll include**](https://github.com/formcargo/github-pages-starter) -- A contact form in one Liquid include that takes your theme's font and colors and posts to a form backend (FormCargo, free plan: unlimited submissions); works on GitHub Pages without a plugin.
+- [**InboxForms Jekyll include**](https://inboxforms.com/for/jekyll-contact-form) -- A contact form to copy as one Liquid include, with the form address set in `_config.yml`, that posts to a form backend (InboxForms, free plan: 300 submissions a month); works on GitHub Pages without a plugin.
 - [**Minuteform Jekyll include**](https://github.com/vedetile-code/minuteform-integrations/tree/main/jekyll) -- Render an accessible contact form that posts to a form backend (Minuteform, free plan: 1 form, 100 submissions a month) with one Liquid include; works on GitHub Pages without a plugin. [Site](https://minuteform.pages.dev/integrations/static-sites/).
 - [**Jekyll Snippets @ Planet Jekyll**](http://planetjekyll.github.io/snippets) (github:  [planetjekyll/snippets](https://github.com/planetjekyll/snippets))
 - [**Jekyll Snippets/CheatSheet Page @ CloudCannon Academy _(formally Jekyll Tips)_**](https://learn.cloudcannon.com/jekyll-cheat-sheet/)
